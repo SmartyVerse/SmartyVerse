@@ -1,0 +1,50 @@
+name: Daily activity ledger
+
+on:
+  schedule:
+    # Every 30 minutes, UTC. 18:30 UTC is 00:00 IST, so the daily plan starts
+    # around midnight IST and the half-hour slots align with IST :00 / :30.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Inspect state and log the planned action without committing"
+        type: boolean
+        default: false
+      force_next:
+        description: "Testing only: create the next pending planned update now (stays within the daily 2-10 limit)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-activity-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  activity:
+    name: Daily activity update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+          persist-credentials: true
+
+      - name: Configure Git identity
+        run: |
+          git config user.name "SmartyVerse"
+          git config user.email "rj533461@gmail.com"
+
+      - name: Record daily activity update
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE_NEXT: ${{ inputs.force_next }}
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python3 automation/daily_activity.py
