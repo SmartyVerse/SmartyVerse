@@ -1,0 +1,24 @@
+{
+  "username": "SmartyVerse",
+  "name": "Suraj Shinde",
+  "accent": "#ff4d4d",
+  "roles": ["CS student", "building interactive 3D web experiences"],
+  "chips": ["@SmartyVerse", "building in public"],
+  "headlines": [
+    "I build interactive web experiences that feel like places.",
+    "SmartyVerse: a 3D developer room and portfolio in the browser.",
+    "CS student exploring 3D web, systems and open source."
+  ],
+  "about": "I'm Suraj Shinde, a computer science student who builds interactive web experiences. My main project, SmartyVerse, is a 3D developer room and portfolio built with React, Three.js, React Three Fiber and GSAP. I also explore operating-system algorithms and practical tools in my repos.",
+  "now": "building SmartyVerse and exploring 3D web.",
+  "links": [
+    {"kind": "website", "label": "Website", "handle": "smartyverse.github.io/smarty-world", "url": "https://smartyverse.github.io/smarty-world/"},
+    {"kind": "github", "label": "GitHub", "handle": "@SmartyVerse", "url": "https://github.com/SmartyVerse"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "smarty-world", "description": "An explorable 3D developer room and portfolio built with React and Three.js.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "svd", "description": "SMART Downloader: a fast, privacy-minded tool for downloading online videos.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["js", "html", "css", "react", "threejs", "vite", "py", "git", "github", "vscode"]
+}
