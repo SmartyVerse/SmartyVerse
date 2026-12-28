@@ -10,7 +10,11 @@
     {
       "slot": 2,
       "at": "2026-12-29T04:36:00+05:30",
-      "status": "pending"
+      "status": "done",
+      "done_at": "2026-12-29T00:54:36+05:30",
+      "run_id": "52368048221",
+      "trigger": "workflow_dispatch",
+      "forced": true
     },
     {
       "slot": 3,
