@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Kolkata (IST, UTC+05:30)",
+  "created_at": "2026-12-31T03:08:08+05:30",
+  "commit_count": 8,
+  "min_gap_minutes": 30,
+  "plan_slot": 1,
+  "created_by_run": "52845151879",
+  "targets": [
+    {
+      "slot": 2,
+      "at": "2026-12-31T04:36:00+05:30",
+      "status": "pending"
+    },
+    {
+      "slot": 3,
+      "at": "2026-12-31T06:49:00+05:30",
+      "status": "pending"
+    },
+    {
+      "slot": 4,
+      "at": "2026-12-31T10:02:00+05:30",
+      "status": "pending"
+    },
+    {
+      "slot": 5,
+      "at": "2026-12-31T14:13:00+05:30",
+      "status": "pending"
+    },
+    {
+      "slot": 6,
+      "at": "2026-12-31T15:17:00+05:30",
+      "status": "pending"
+    },
+    {
+      "slot": 7,
+      "at": "2026-12-31T18:51:00+05:30",
+      "status": "pending"
+    },
+    {
+      "slot": 8,
+      "at": "2026-12-31T22:38:00+05:30",
+      "status": "pending"
+    }
+  ]
+}
