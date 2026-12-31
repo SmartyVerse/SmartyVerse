@@ -18,7 +18,10 @@
     {
       "slot": 3,
       "at": "2026-12-31T06:49:00+05:30",
-      "status": "pending"
+      "status": "done",
+      "done_at": "2026-12-31T15:16:36+05:30",
+      "run_id": "52942238815",
+      "trigger": "schedule"
     },
     {
       "slot": 4,
