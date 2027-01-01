@@ -18,7 +18,10 @@
     {
       "slot": 3,
       "at": "2027-01-01T13:08:00+05:30",
-      "status": "pending"
+      "status": "done",
+      "done_at": "2027-01-01T18:02:46+05:30",
+      "run_id": "53138935678",
+      "trigger": "schedule"
     },
     {
       "slot": 4,
