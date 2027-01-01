@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Kolkata (IST, UTC+05:30)",
+  "created_at": "2027-01-02T02:14:16+05:30",
+  "commit_count": 3,
+  "min_gap_minutes": 30,
+  "plan_slot": 1,
+  "created_by_run": "53197035242",
+  "targets": [
+    {
+      "slot": 2,
+      "at": "2027-01-02T11:02:00+05:30",
+      "status": "pending"
+    },
+    {
+      "slot": 3,
+      "at": "2027-01-02T20:48:00+05:30",
+      "status": "pending"
+    }
+  ]
+}
